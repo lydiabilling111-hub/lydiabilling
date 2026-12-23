@@ -1,0 +1,17 @@
+# Lydia Billing
+
+> Billing software for shops and businesses, from Kerala, India. Android app and Windows PC version.
+
+## Features
+- Bills with barcode scan or item search; GST tax invoice when a GSTIN is entered
+- Stock and batch expiry dates
+- Barcode labels
+- Customers, credit bills and payment history
+- Sales, GST and stock reports
+- Android app billing works without internet; data stays on the device
+
+## Links
+- [Home and Android download](https://www.lydiabilling.in/)
+- [Privacy policy](https://www.lydiabilling.in/privacy.html)
+
+Contact: lydiabilling111@gmail.com
